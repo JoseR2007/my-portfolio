@@ -14,7 +14,14 @@ import { projects_sect, projects } from "../data/content";
     <div class="pj-container-cards">
       {
         projects.map((p) => (
-          <Card title={p.name} desc={p.desc} link={p.link} srcImg={p.src_img} />
+          <Card
+            title={p.name}
+            desc={p.desc}
+            link={p.link}
+            srcImg={p.src_img}
+            ariaImg={p.aria_img}
+            ariaBtn={p.aria_btn}
+          />
         ))
       }
     </div>

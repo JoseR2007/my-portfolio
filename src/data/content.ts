@@ -4,6 +4,8 @@ interface CardProject {
   src_img: string
   alias?: string // El componente Astro Card maneja alias automatica si no existe
   link: string
+  aria_img: string
+  aria_btn: string
 }
 
 export const presenation_sect = {
@@ -32,6 +34,8 @@ export const projects: CardProject[] = [
     name: "Node web scrapper",
     desc: "Un proyecto de terminal que permite extraer informacion basica de una pagina web.",
     src_img: "/images/scrapper_screenshot.png",
-    link: "https://github.com/JoseR2007/node-web-scraper"
+    link: "https://github.com/JoseR2007/node-web-scraper",
+    aria_img: "Una imagen del proyecto en ejecución",
+    aria_btn: "Ver codigo y más informacion en Github"
   }
 ] as const;

@@ -3,7 +3,9 @@ import "../styles/global.css";
 const { title, href, ariaLabel = "Más información" } = Astro.props;
 ---
 
-<a href={href} class="secundary-btn" target="_blank">{title}</a>
+<a href={href} class="secundary-btn" target="_blank" aria-label={ariaLabel}
+  >{title}</a
+>
 
 <style>
   .secundary-btn {

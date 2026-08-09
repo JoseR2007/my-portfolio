@@ -1,21 +1,29 @@
 ---
 import "../styles/global.css";
 import PrimaryBtn from "./PrimaryBtn.astro";
-const { title, desc, link, srcImg, alias = title } = Astro.props; // alias es opcional
+const {
+  title,
+  desc,
+  link,
+  srcImg,
+  alias = title,
+  ariaImg,
+  ariaBtn,
+} = Astro.props; // alias es opcional
 
 const title_uri = alias.toLowerCase().replaceAll(" ", "-");
 ---
 
 <article class="card">
   <div class="cd-container-img">
-    <img src={srcImg} alt="Image of project" />
+    <img src={srcImg} alt="Image of project" aria-label={ariaImg} />
   </div>
   <div class="cd-about">
     <span class="cd-uri-title">~/projects/{title_uri}/</span>
     <b>{title}</b>
     <p>{desc}</p>
     <div class="cd-container-btns">
-      <PrimaryBtn title="Ver en github" href={link} />
+      <PrimaryBtn title="Ver en github" href={link} ariaLabel={ariaBtn} />
     </div>
   </div>
 </article>
