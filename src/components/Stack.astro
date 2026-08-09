@@ -1,0 +1,90 @@
+---
+import "@styles/global.css";
+import { stack_sect } from "@/data/content";
+
+const skills_length = stack_sect.skills.length;
+---
+
+<section class="stack">
+  <section class="sk-content">
+    <div class="sk-top">
+      <span>03 - mi stack</span>
+      <h2>{stack_sect.title}</h2>
+    </div>
+    <div class="sk-code">
+      <span>{"{"}</span>
+      {
+        stack_sect.skills.map((s, j) => (
+          <>
+            <div class="pkg-ident">
+              <span class="pkg-title">"{s.title}": </span> {"["}
+              {s.elements.map((e, i) => (
+                <>
+                  <span class="pkg-lan">"{e}"</span>
+                  {i < s.elements.length - 1 ? ", " : ""}
+                </>
+              ))}
+              {"]"}
+              {j < skills_length - 1 ? ", " : ""}
+            </div>
+          </>
+        ))
+      }
+      <span>{"}"}</span>
+    </div>
+  </section>
+</section>
+
+<style>
+  .stack {
+    max-width: calc(100% - 45%);
+    margin: 0 auto;
+    padding: 5em 2em;
+  }
+
+  .sk-content {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .sk-top {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 2em;
+
+    & span {
+      font-family: var(--font-terminal-style);
+      font-size: 0.8rem;
+      color: var(--color-accent);
+    }
+
+    & h2 {
+      font-family: var(--font-titles);
+      margin-top: 0em;
+      margin-bottom: 0em;
+    }
+  }
+
+  .sk-code {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color-absolut-black);
+    padding: 2em 2em;
+    border-radius: 1em;
+    font-family: var(--font-terminal-style);
+  }
+
+  .pkg-ident {
+    margin-left: 2em;
+
+    & .pkg-title {
+      font-family: var(--font-terminal-style);
+      color: #2f6f4e;
+    }
+
+    & .pkg-lan {
+      font-family: var(--font-terminal-style);
+      color: #b9862f;
+    }
+  }
+</style>

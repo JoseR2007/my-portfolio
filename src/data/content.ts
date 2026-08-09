@@ -39,6 +39,15 @@ export const contact_sect = {
   ]
 }
 
+export const stack_sect = {
+  title: "Con qué trabajo a diario",
+  skills: [
+    { title: "lenguajes", elements: ["C", "Java", "JavaScript", "TypeScript", "HTML", "CSS"] },
+    { title: "frontend", elements: ["React", "Astro"] },
+    { title: "backend", elements: ["Node.js", "Express.js", "MySQL"] }
+  ]
+}
+
 export const projects: CardProject[] = [
   {
     name: "Node web scrapper",

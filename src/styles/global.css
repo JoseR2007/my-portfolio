@@ -4,6 +4,9 @@
   --color-text: #F7F7F4;
   --color-text-secundary: #5B616B;
 
+  --color-line-divisor: #2A2D33;
+  --color-absolut-black: #000;
+
   --font-titles: "Space Grotesk", sans-serif;
   --font-body: "Inter", sans-serif;
   --font-terminal-style: "JetBrains Mono", monospace;
