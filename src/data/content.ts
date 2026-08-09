@@ -29,6 +29,15 @@ export const projects_sect = {
   desc: "¡Puedes ver su codigo y más informacion en Github!"
 } as const;
 
+export const contact_sect = {
+  title: "¿Hablamos?",
+  desc: "Disponible para proyectos Freelance y de medio tiempo.",
+  links: [
+    { text: "github.com/JoseR2007/", url: "https://github.com/JoseR2007" },
+    { text: "linkedin.com/in/josé-r-tineo-garcía/", url: "https://www.linkedin.com/in/jos%C3%A9-r-tineo-garc%C3%ADa-1a4121392/" }
+  ]
+}
+
 export const projects: CardProject[] = [
   {
     name: "Node web scrapper",

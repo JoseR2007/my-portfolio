@@ -1,0 +1,59 @@
+---
+import "@styles/global.css";
+import { contact_sect } from "@/data/content";
+---
+
+<section class="contact">
+  <section class="ct-content">
+    <div class="ct-desc">
+      <h2>{contact_sect.title}</h2>
+      <p>{contact_sect.desc}</p>
+    </div>
+    <div class="ct-container-links">
+      {
+        contact_sect.links.map((l) => (
+          <a href={l.url} target="_blank">
+            {l.text}
+          </a>
+        ))
+      }
+    </div>
+  </section>
+</section>
+
+<style>
+  .contact {
+    max-width: calc(100% - 45%);
+    margin: 0 auto;
+    padding: 5em 2em;
+  }
+
+  .ct-content {
+    background-color: var(--color-text);
+    border-radius: 0.5em;
+    padding: 1em 2em;
+    display: flex;
+    flex-direction: row;
+    align-content: space-between;
+    gap: 1em;
+  }
+
+  .ct-desc {
+    max-width: 15em;
+
+    & h2 {
+      color: var(--color-background);
+      font-family: var(--font-titles);
+    }
+
+    & p {
+      color: var(--color-background);
+      font-family: var(--font-body);
+    }
+  }
+
+  .ct-container-link {
+    display: flex;
+    flex-direction: column;
+  }
+</style>
