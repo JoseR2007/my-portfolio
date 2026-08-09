@@ -6,6 +6,7 @@ interface CardProject {
   link: string
   aria_img: string
   aria_btn: string
+  tags: string[]
 }
 
 export const presenation_sect = {
@@ -33,8 +34,8 @@ export const contact_sect = {
   title: "¿Hablamos?",
   desc: "Disponible para proyectos Freelance y de medio tiempo.",
   links: [
-    { text: "github.com/JoseR2007/", url: "https://github.com/JoseR2007" },
-    { text: "linkedin.com/in/josé-r-tineo-garcía/", url: "https://www.linkedin.com/in/jos%C3%A9-r-tineo-garc%C3%ADa-1a4121392/" }
+    { text: " github.com/JoseR2007", url: "https://github.com/JoseR2007" },
+    { text: " linkedin.com/in/jose-r", url: "https://www.linkedin.com/in/jos%C3%A9-r-tineo-garc%C3%ADa-1a4121392/" }
   ]
 }
 
@@ -45,6 +46,10 @@ export const projects: CardProject[] = [
     src_img: "/images/scrapper_screenshot.png",
     link: "https://github.com/JoseR2007/node-web-scraper",
     aria_img: "Una imagen del proyecto en ejecución",
-    aria_btn: "Ver codigo y más informacion en Github"
+    aria_btn: "Ver codigo y más informacion en Github",
+    tags: [
+      "Node.js",
+      "JavaScript"
+    ]
   }
 ] as const;

@@ -13,6 +13,21 @@ import { contact_sect } from "@/data/content";
       {
         contact_sect.links.map((l) => (
           <a href={l.url} target="_blank" class="ct-url">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="2.5"
+              stroke="currentColor"
+              class="ct-icon"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="m4.5 19.5 15-15m0 0H8.25m11.25 0v11.25"
+              />
+            </svg>
+
             {l.text}
           </a>
         ))
@@ -63,10 +78,20 @@ import { contact_sect } from "@/data/content";
     color: var(--color-text-secundary);
     text-decoration: none;
     font-family: var(--font-body);
+
+    & .ct-icon {
+      width: 0.7em;
+      align-items: center;
+      color: var(--color-accent);
+    }
   }
 
   .ct-url:hover,
   .ct-url:focus {
     color: var(--color-background);
+
+    & .ct-icon {
+      color: var(--color-accent);
+    }
   }
 </style>

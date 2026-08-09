@@ -1,6 +1,18 @@
 ---
 import "@styles/global.css";
 import PrimaryBtn from "@components/PrimaryBtn.astro";
+
+interface Props {
+  title: string;
+  desc: string;
+  link: string;
+  srcImg: string;
+  alias?: string;
+  ariaImg: string;
+  ariaBtn: string;
+  lenguajes: string[];
+}
+
 const {
   title,
   desc,
@@ -9,6 +21,7 @@ const {
   alias = title,
   ariaImg,
   ariaBtn,
+  lenguajes,
 } = Astro.props; // alias es opcional
 
 const title_uri = alias.toLowerCase().replaceAll(" ", "-");
@@ -22,6 +35,9 @@ const title_uri = alias.toLowerCase().replaceAll(" ", "-");
     <span class="cd-uri-title">~/projects/{title_uri}/</span>
     <b>{title}</b>
     <p>{desc}</p>
+    <div class="cd-container-tags">
+      {lenguajes?.map((l) => <span class="cd-lan">{l}</span>)}
+    </div>
     <div class="cd-container-btns">
       <PrimaryBtn title="Ver en github" href={link} ariaLabel={ariaBtn} />
     </div>
@@ -72,6 +88,20 @@ const title_uri = alias.toLowerCase().replaceAll(" ", "-");
     font-family: var(--font-terminal-style);
     color: var(--color-text-secundary);
     font-size: 0.8rem;
+  }
+
+  .cd-container-tags {
+    display: flex;
+    flex-direction: row;
+    gap: 0.5em;
+    margin-bottom: 1em;
+
+    & .cd-lan {
+      font-family: var(--font-terminal-style);
+      background-color: rgba(45, 91, 255, 0.35);
+      padding: 0.1em 0.5em;
+      border-radius: 0.2em;
+    }
   }
 
   .cd-container-btns {

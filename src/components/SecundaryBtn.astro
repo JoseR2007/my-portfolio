@@ -1,5 +1,11 @@
 ---
 import "@styles/global.css";
+
+interface Props {
+  title: string;
+  href: string;
+  ariaLabel?: string;
+}
 const { title, href, ariaLabel = "Más información" } = Astro.props;
 ---
 

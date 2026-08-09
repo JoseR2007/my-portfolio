@@ -4,7 +4,7 @@ import Card from "@components/Card.astro";
 import { projects_sect, projects } from "@data/content";
 ---
 
-<section class="projects">
+<section class="projects" id="projects">
   <section class="pj-content">
     <section class="pj-top">
       <span>01 - mi trabajo</span>
@@ -21,6 +21,7 @@ import { projects_sect, projects } from "@data/content";
             srcImg={p.src_img}
             ariaImg={p.aria_img}
             ariaBtn={p.aria_btn}
+            lenguajes={p.tags}
           />
         ))
       }
