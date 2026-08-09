@@ -1,7 +1,7 @@
 ---
 import "../styles/global.css";
 import PrimaryBtn from "./PrimaryBtn.astro";
-const { title, desc, link, srcImg, alias = title } = Astro.props;
+const { title, desc, link, srcImg, alias = title } = Astro.props; // alias es opcional
 
 const title_uri = alias.toLowerCase().replaceAll(" ", "-");
 ---
@@ -23,7 +23,7 @@ const title_uri = alias.toLowerCase().replaceAll(" ", "-");
 <style>
   .card {
     display: grid;
-    grid-template-columns: 0.8fr 1.2fr;
+    grid-template-columns: 0.7fr 1fr;
     gap: 1em;
     padding: 0.5em;
     border-radius: 0.5em;
@@ -49,21 +49,21 @@ const title_uri = alias.toLowerCase().replaceAll(" ", "-");
     display: flex;
     flex-direction: column;
     padding: 0.2em;
-  }
 
-  .cd-about > b {
-    font-family: var(--font-titles);
-    font-size: 1.5rem;
+    & b {
+      font-family: var(--font-titles);
+      font-size: 1.5rem;
+    }
+
+    & p {
+      font-family: var(--font-body);
+    }
   }
 
   .cd-uri-title {
     font-family: var(--font-terminal-style);
     color: var(--color-text-secundary);
     font-size: 0.8rem;
-  }
-
-  .cd-about > p {
-    font-family: var(--font-body);
   }
 
   .cd-container-btns {

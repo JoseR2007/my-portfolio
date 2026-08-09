@@ -2,19 +2,19 @@ interface CardProject {
   name: string
   desc: string
   src_img: string
-  alias?: string
+  alias?: string // El componente Astro Card maneja alias automatica si no existe
   link: string
 }
 
-export const presenation = {
+export const presenation_sect = {
   title: "Construyendo software con",
   title_enfasis: "atención al detalle",
   desc: "Desarrollador web Frontend con experiencia en Backend. Más de 3 años escribiendo codigo que no se rompe y que el equipo entiende."
 } as const;
 
-export const about = {
+export const about_sect = {
   title: "Sobre mi",
-  pagraph1: "Me enamoré de la programación y el mundo del desarrollo cuando tan solo tenia 15 años y desde entonces no he parado de aprender y mejorar.",
+  pagraph1: "Me enamoré de la programación y el mundo del desarrollo cuando tan solo tenia 15 años y desde entonces no he parado de aprender y mejorar. ",
   pagraph2: "Mi objetivo es claro: Crear código que no se solo funcione; debe ser escalable, manejable e intuitivo.",
   tags: [
     { title: "3+", desc: "Años programando" },
@@ -25,7 +25,7 @@ export const about = {
 export const projects_sect = {
   title: "Proyectos seleccionados",
   desc: "¡Puedes ver su codigo y más informacion en Github!"
-}
+} as const;
 
 export const projects: CardProject[] = [
   {
@@ -34,4 +34,4 @@ export const projects: CardProject[] = [
     src_img: "/images/scrapper_screenshot.png",
     link: "https://github.com/JoseR2007/node-web-scraper"
   }
-]
+] as const;

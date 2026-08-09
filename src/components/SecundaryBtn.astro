@@ -1,9 +1,9 @@
 ---
 import "../styles/global.css";
-const { title, href } = Astro.props;
+const { title, href, ariaLabel = "Más información" } = Astro.props;
 ---
 
-<a href={href} class="secundary-btn">{title}</a>
+<a href={href} class="secundary-btn" target="_blank">{title}</a>
 
 <style>
   .secundary-btn {

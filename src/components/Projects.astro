@@ -1,16 +1,23 @@
 ---
 import "../styles/global.css";
 import Card from "./Card.astro";
+import { projects_sect, projects } from "../data/content";
 ---
 
 <section class="projects">
   <section class="pj-content">
     <section class="pj-top">
       <span>01 - mi trabajo</span>
-      <h2>Proyectos seleccionados</h2>
-      <p class="pj-desc">¡Puedes ver su codigo y más informacion en Github!</p>
+      <h2>{projects_sect.title}</h2>
+      <p class="pj-desc">{projects_sect.desc}</p>
     </section>
-    <div class="pj-container-cards"></div>
+    <div class="pj-container-cards">
+      {
+        projects.map((p) => (
+          <Card title={p.name} desc={p.desc} link={p.link} srcImg={p.src_img} />
+        ))
+      }
+    </div>
   </section>
 </section>
 
