@@ -12,7 +12,7 @@ import { contact_sect } from "@/data/content";
     <div class="ct-container-links">
       {
         contact_sect.links.map((l) => (
-          <a href={l.url} target="_blank">
+          <a href={l.url} target="_blank" class="ct-url">
             {l.text}
           </a>
         ))
@@ -35,7 +35,8 @@ import { contact_sect } from "@/data/content";
     display: flex;
     flex-direction: row;
     align-content: space-between;
-    gap: 1em;
+    align-items: center;
+    gap: calc(100% - 66%);
   }
 
   .ct-desc {
@@ -52,8 +53,20 @@ import { contact_sect } from "@/data/content";
     }
   }
 
-  .ct-container-link {
+  .ct-container-links {
     display: flex;
     flex-direction: column;
+    gap: 0.5em;
+  }
+
+  .ct-url {
+    color: var(--color-text-secundary);
+    text-decoration: none;
+    font-family: var(--font-body);
+  }
+
+  .ct-url:hover,
+  .ct-url:focus {
+    color: var(--color-background);
   }
 </style>

@@ -1,4 +1,6 @@
 ---
+import "@styles/global.css";
+
 import Layout from "@layouts/Layout.astro";
 import Presentation from "@components/Presentation.astro";
 import Projects from "@components/Projects.astro";
@@ -17,3 +19,9 @@ import Contact from "@/components/Contact.astro";
 		<Contact />
 	</main>
 </Layout>
+
+<style>
+	hr {
+		color: var(--color-text-secundary);
+	}
+</style>
