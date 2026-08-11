@@ -49,9 +49,11 @@ const title_uri = alias.toLowerCase().replaceAll(" ", "-");
     display: grid;
     grid-template-columns: 0.7fr 1fr;
     gap: 1em;
-    padding: 0.5em;
-    border-radius: 0.5em;
-    transition: 0.25s;
+    padding: 1em;
+    border-radius: 1em;
+    transition:
+      background 0.25s,
+      transform 0.25s;
   }
 
   .card:hover {
@@ -66,7 +68,7 @@ const title_uri = alias.toLowerCase().replaceAll(" ", "-");
   .cd-container-img > img {
     width: 100%;
     height: 100%;
-    border-radius: 0.5em;
+    border-radius: 1em;
   }
 
   .cd-about {
@@ -109,5 +111,11 @@ const title_uri = alias.toLowerCase().replaceAll(" ", "-");
     display: flex;
     flex-direction: row;
     gap: 1em;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .card {
+      transition: none;
+    }
   }
 </style>

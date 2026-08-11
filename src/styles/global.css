@@ -11,3 +11,16 @@
   --font-body: "Inter", sans-serif;
   --font-terminal-style: "JetBrains Mono", monospace;
 }
+
+@keyframes pointer-animation {
+
+  0%,
+  49.9% {
+    opacity: 0%;
+  }
+
+  50%,
+  100% {
+    opacity: 100%;
+  }
+}
