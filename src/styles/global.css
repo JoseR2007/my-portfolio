@@ -12,6 +12,44 @@
   --font-terminal-style: "JetBrains Mono", monospace;
 }
 
+/* Inter font - variation */
+@font-face {
+  font-family: "Inter";
+  src: url("/fonts/inter_variable.ttf") format("truetype-variations");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+/* Space Grotesk fonts - static 2 weights */
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("/fonts/spaceGrotesk_bold.ttf") format("truetype");
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("/fonts/spaceGrotesk_medium.ttf") format("truetype");
+  font-weight: 500;
+  font-display: swap;
+}
+
+/* JetBrains Mono - static 2 weights */
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("/fonts/jetBrainsMono_bold.ttf") format("truetype");
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("/fonts/jetBrainsMono_regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+
 @keyframes pointer-animation {
 
   0%,
