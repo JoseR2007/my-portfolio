@@ -10,6 +10,7 @@
   --font-titles: "Space Grotesk", sans-serif;
   --font-body: "Inter", sans-serif;
   --font-terminal-style: "JetBrains Mono", monospace;
+  --test: 1020px;
 }
 
 /* Inter font - variation */
