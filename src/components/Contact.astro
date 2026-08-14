@@ -47,11 +47,9 @@ import { contact_sect } from "@/data/content";
     background-color: var(--color-text);
     border-radius: 0.5em;
     padding: 1em 2em;
-    display: flex;
-    flex-direction: row;
-    align-content: space-between;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
     align-items: center;
-    gap: calc(100% - 66%);
   }
 
   .ct-desc {
@@ -72,6 +70,7 @@ import { contact_sect } from "@/data/content";
     display: flex;
     flex-direction: column;
     gap: 0.5em;
+    align-items: end;
   }
 
   .ct-url {
@@ -102,6 +101,7 @@ import { contact_sect } from "@/data/content";
     }
 
     .ct-content {
+      display: flex;
       flex-direction: column;
       gap: 1em;
       align-items: normal;
@@ -109,6 +109,10 @@ import { contact_sect } from "@/data/content";
 
     .ct-desc {
       max-width: 100%;
+    }
+
+    .ct-container-links {
+      align-items: normal;
     }
   }
 </style>

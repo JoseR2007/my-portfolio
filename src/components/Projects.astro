@@ -58,13 +58,38 @@ import { projects_sect, projects } from "@data/content";
     margin-top: 0em;
   }
 
-  @media (max-width: 768px) {
+  .pj-container-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+  }
+
+  @media (max-width: 1024px) {
+    .projects {
+      max-width: calc(100% - 25%);
+    }
+
+    .pj-top {
+      margin-left: 13.5%;
+    }
+  }
+
+  @media (max-width: 768px) and (hover: none) and (pointer: coarse) {
     .projects {
       max-width: 90%;
     }
 
     .pj-top {
       margin-left: 1%;
+    }
+
+    .pj-container-cards {
+      display: flex;
+      flex-direction: row;
+      gap: 1em;
+      overflow-x: scroll;
+      scroll-snap-type: x mandatory;
+      scroll-padding: 0 1em;
     }
   }
 </style>

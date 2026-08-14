@@ -12,10 +12,9 @@ import { presenation_sect } from "@data/content";
     </div>
     <div class="pt-top">
       <h1>{presenation_sect.title}</h1>
-      <div class="pt-container-enfasis">
-        <h1 class="pt-h1-enfasis">{presenation_sect.title_enfasis}</h1>
-        <span class="pt-pointer"></span>
-      </div>
+      <h1 class="pt-h1-enfasis">
+        {presenation_sect.title_enfasis}
+      </h1>
       <p>
         {presenation_sect.desc}
       </p>
@@ -61,23 +60,19 @@ import { presenation_sect } from "@data/content";
     }
   }
 
-  .pt-container-enfasis {
-    display: flex;
-    flex-direction: row;
-    gap: 3px;
-    align-items: center;
-  }
-
-  .pt-pointer {
-    background-color: var(--color-accent);
-    height: 1.6em;
-    border: 0.3em solid var(--color-accent);
-    border-radius: 0.5px;
-    animation: pointer-animation 1s infinite;
-  }
-
   .pt-h1-enfasis {
     color: var(--color-accent);
+  }
+
+  .pt-h1-enfasis::after {
+    content: "";
+    display: inline-block;
+    width: 0.25em;
+    height: 0.75em;
+    background-color: var(--color-accent);
+    margin-left: 0.15em;
+    vertical-align: -0.001em;
+    animation: pointer-animation 1s infinite;
   }
 
   .pt-container-btns {
