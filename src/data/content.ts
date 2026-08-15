@@ -37,7 +37,7 @@ export const contact_sect = {
     { text: " github.com/JoseR2007", url: "https://github.com/JoseR2007" },
     { text: " linkedin.com/in/jose-r", url: "https://www.linkedin.com/in/jos%C3%A9-r-tineo-garc%C3%ADa-1a4121392/" }
   ]
-}
+} as const;
 
 export const stack_sect = {
   title: "Con qué trabajo a diario",
@@ -46,13 +46,13 @@ export const stack_sect = {
     { title: "frontend", elements: ["React", "Astro"] },
     { title: "backend", elements: ["Node.js", "Express.js", "MySQL"] }
   ]
-}
+} as const;
 
 export const projects: CardProject[] = [
   {
     name: "Node web scrapper",
     desc: "Un proyecto de terminal que permite extraer informacion basica de una pagina web.",
-    src_img: "/images/scrapper_screenshot.png",
+    src_img: "/images/scrapper_screenshot.webp",
     link: "https://github.com/JoseR2007/node-web-scraper",
     aria_img: "Una imagen del proyecto en ejecución",
     aria_btn: "Ver codigo y más informacion en Github",
