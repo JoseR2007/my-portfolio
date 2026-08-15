@@ -16,7 +16,7 @@
 /* Inter font - variation */
 @font-face {
   font-family: "Inter";
-  src: url("/fonts/inter_variable.ttf") format("truetype-variations");
+  src: url("/fonts/inter_variable.woff2") format("woff2-variations");
   font-weight: 100 900;
   font-display: swap;
 }
@@ -24,14 +24,14 @@
 /* Space Grotesk fonts - static 2 weights */
 @font-face {
   font-family: "Space Grotesk";
-  src: url("/fonts/spaceGrotesk_bold.ttf") format("truetype");
+  src: url("/fonts/spaceGrotesk_bold.woff2") format("woff2");
   font-weight: 700;
   font-display: swap;
 }
 
 @font-face {
   font-family: "Space Grotesk";
-  src: url("/fonts/spaceGrotesk_medium.ttf") format("truetype");
+  src: url("/fonts/spaceGrotesk_medium.woff2") format("woff2");
   font-weight: 500;
   font-display: swap;
 }
@@ -39,14 +39,14 @@
 /* JetBrains Mono - static 2 weights */
 @font-face {
   font-family: "JetBrains Mono";
-  src: url("/fonts/jetBrainsMono_bold.ttf") format("truetype");
+  src: url("/fonts/jetBrainsMono_bold.woff2") format("woff2");
   font-weight: 700;
   font-display: swap;
 }
 
 @font-face {
   font-family: "JetBrains Mono";
-  src: url("/fonts/jetBrainsMono_regular.ttf") format("truetype");
+  src: url("/fonts/jetBrainsMono_regular.woff2") format("woff2");
   font-weight: 400;
   font-display: swap;
 }
