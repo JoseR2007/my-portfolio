@@ -50,14 +50,15 @@ export const stack_sect = {
 
 export const projects: CardProject[] = [
   {
-    name: "Node web scrapper",
-    desc: "Un proyecto de terminal que permite extraer informacion basica de una pagina web.",
-    src_img: "/images/scrapper_screenshot.webp",
-    link: "https://github.com/JoseR2007/node-web-scraper",
-    aria_img: "Una imagen del proyecto en ejecución",
+    name: "Reminds me",
+    desc: "Una extension para navegadores Chromium que permite crear notas y relacionarlas con una pestaña abiertas y recibir notificaciones cuando te encuentres en ella.",
+    src_img: "/images/reminds-me-cap.webp",
+    link: "https://github.com/JoseR2007/reminds-me",
+    aria_img: "Pagina principal de reminds me",
     aria_btn: "Ver codigo y más informacion en Github",
     tags: [
-      "Node.js",
+      "HTML",
+      "CSS",
       "JavaScript"
     ]
   }
